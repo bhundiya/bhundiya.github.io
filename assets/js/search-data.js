@@ -71,12 +71,12 @@ ninja.data = [{
           title: 'KISS Workshop 2026',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/news/kissworkshop_2026/";
+              window.location.href = "/news/KISS_HOEEstudy_2026/";
             },},{id: "news-uiuc-isam-workshop-2026",
           title: 'UIUC ISAM Workshop 2026',
           description: "",
           section: "News",handler: () => {
-              window.location.href = "/news/uiucISAMworkshop_2026/";
+              window.location.href = "/news/UIUC_ISAMworkshop_2026/";
             },},{id: "news-dr-bhundiya-gave-a-talk-titled-towards-rapid-and-efficient-assembly-and-manufacturing-of-large-structures-in-space-at-the-asme-aerospace-structures-structural-dynamics-and-materials-ssdm-conference-in-long-beach-ca",
           title: 'Dr. Bhundiya gave a talk titled “Towards Rapid and Efficient Assembly and Manufacturing...',
           description: "",
@@ -89,8 +89,11 @@ ninja.data = [{
           section: "News",},{id: "news-dr-bhundiya-gave-an-invited-talk-titled-design-for-in-space-manufacturing-a-framework-for-efficient-and-rapid-construction-of-space-structures-at-the-astm-international-conference-on-advanced-manufacturing-icam-in-orlando-fl",
           title: 'Dr. Bhundiya gave an invited talk titled “Design for In-Space Manufacturing: A Framework...',
           description: "",
-          section: "News",},{id: "news-dr-bhundiya-presented-the-paper-more-than-a-manipulator-planning-propellant-free-attitude-maneuvers-for-free-floating-spacecraft-at-the-international-conference-on-space-robotics-isparo-in-cologne-germany-the-paper-received-the-orbital-robotics-best-paper-runner-up-award",
-          title: 'Dr. Bhundiya presented the paper “More than a Manipulator: Planning Propellant-Free Attitude Maneuvers...',
+          section: "News",},{id: "news-dr-bhundiya-presented-our-paper-more-than-a-manipulator-planning-propellant-free-attitude-maneuvers-for-free-floating-spacecraft-at-the-international-conference-on-space-robotics-isparo-in-cologne-germany-the-paper-received-the-orbital-robotics-best-paper-runner-up-award",
+          title: 'Dr. Bhundiya presented our paper “More than a Manipulator: Planning Propellant-Free Attitude Maneuvers...',
+          description: "",
+          section: "News",},{id: "news-dr-bhundiya-attended-the-in-space-manufacturing-and-autonomous-systems-https-www-ervacommunity-org-task-force-engineering-research-frontiers-in-space-manufacturing-and-autonomous-systems-visioning-event-hosted-by-the-nsf-engineering-research-visioning-alliance-erva-https-www-ervacommunity-org-in-alexandria-va",
+          title: 'Dr. Bhundiya attended the [In-Space Manufacturing and Autonomous Systems](https://www.ervacommunity.org/task-force/engineering-research-frontiers-in-space-manufacturing-and-autonomous-systems/) visioning event hosted by...',
           description: "",
           section: "News",},{id: "projects-spacecraft-attitude-control",
           title: 'Spacecraft attitude control',
