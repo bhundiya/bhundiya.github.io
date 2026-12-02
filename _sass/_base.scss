@@ -416,6 +416,22 @@ ul.task-list input[type="checkbox"] {
 .social {
   text-align: center;
 
+  .lab-logo {
+    margin: 1.5rem 0 1rem;
+
+    img {
+      width: 150px;
+      max-width: 50%;
+      height: auto;
+      opacity: 0.85;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    a:hover img {
+      opacity: 1;
+    }
+  }
+
   .contact-icons {
     font-size: 2rem;
 

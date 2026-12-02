@@ -199,6 +199,10 @@ exclude:
   - readme_preview/
   - vendor
   - cv.md
+  # SPARC logo design source files: kept in the repo, not published
+  - assets/img/logos/sparc/*.ai
+  - assets/img/logos/sparc/*.eps
+  - assets/img/logos/sparc/*.pdf
 keep_files:
   - CNAME
   - .nojekyll
