@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-The SPARC lab attended the [Confergence Forum](https://cosmicspace.org/confergence-2026/) co-hosted by the [Consortium for Space Mobility and ISAM Capabilities](https://cosmicspace.org/) in Farifax, VA
+The SPARC lab attended the [Confergence Forum co-hosted by the Consortium for Space Mobility and ISAM Capabilities](https://cosmicspace.org/confergence-2026/) in Farifax, VA

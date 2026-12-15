@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Dr. Bhundiya served as an invited participant at the [NSF Engineering Research Visioning Alliance (ERVA)](https://www.ervacommunity.org/) Visioning Event on [In-Space Manufacturing and Autonomous Systems](https://www.ervacommunity.org/task-force/engineering-research-frontiers-in-space-manufacturing-and-autonomous-systems/) in Alexandria, VA
+Dr. Bhundiya served as an invited participant at the [NSF Engineering Research Visioning Alliance (ERVA) Visioning Event on In-Space Manufacturing and Autonomous Systems](https://www.ervacommunity.org/task-force/engineering-research-frontiers-in-space-manufacturing-and-autonomous-systems/) in Alexandria, VA
